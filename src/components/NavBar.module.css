@@ -1,0 +1,11 @@
+.active:hover{
+    background-color: bisque;
+    border-radius: 5px;
+}
+.active {
+    padding: 2px;
+
+}
+.active:focus{
+    background-color: bisque;
+}
